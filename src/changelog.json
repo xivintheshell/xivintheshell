@@ -1,5 +1,11 @@
 [
 	{
+		"date": "12/10/26",
+		"changes": [
+			"[RPR] Fixed a bug where Soulsow did not get replaced by Harvest Moon."
+		]
+	},
+	{
 		"date": "11/11/26",
 		"changes": [
 			"Did a bunch of internal code cleanup, including removing some previously-unused resource declarations. This shouldn't affect any timelines, but please let us know ASAP if anything breaks.",

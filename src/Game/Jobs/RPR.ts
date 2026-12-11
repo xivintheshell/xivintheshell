@@ -817,6 +817,12 @@ makeRPRSpell("HARVEST_MOON", 82, {
 		["NEVER", 600],
 		["MELEE_MASTERY_III_RPR", 800],
 	],
+	replaceIf: [
+		{
+			condition: (state) => !state.hasResourceAvailable("SOULSOW"),
+			newSkill: "SOULSOW",
+		},
+	],
 	startOnHotbar: false,
 	aspect: Aspect.Other,
 	castTime: 0,
