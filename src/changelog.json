@@ -1,5 +1,11 @@
 [
 	{
+		"date": "12/12/26",
+		"changes": [
+			"[RPR] Added an \"8 Immortal Sacrifice\" action that maximizes stacks of Immortal Sacrifice."
+		]
+	},
+	{
 		"date": "12/10/26",
 		"changes": [
 			"[RPR] Fixed a bug where Soulsow did not get replaced by Harvest Moon."
