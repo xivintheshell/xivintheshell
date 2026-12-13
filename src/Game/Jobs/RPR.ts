@@ -1219,3 +1219,14 @@ makeRPRAbility("GAIN_SOUL_GAUGE", 50, "cd_GAIN_SOUL_GAUGE", {
 	cooldown: 0.01,
 	onConfirm: (state) => state.resources.get("SOUL").gain(10),
 });
+
+makeRPRAbility("GAIN_IMMORTAL_SACRIFICE", 50, "cd_GAIN_SOUL_GAUGE", {
+	applicationDelay: 0,
+	animationLock: FAKE_SKILL_ANIMATION_LOCK,
+	cooldown: 0.01,
+	validateAttempt: (state) => state.hasResourceAvailable("BLOODSOWN_CIRCLE"),
+	onConfirm: (state) => {
+		state.tryConsumeResource("CIRCLE_OF_SACRIFICE");
+		state.setTimedResource("IMMORTAL_SACRIFICE", 8);
+	},
+});

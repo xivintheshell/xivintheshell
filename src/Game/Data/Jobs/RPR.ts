@@ -205,6 +205,7 @@ export const RPR_ACTIONS = ensureRecord<ActionData>()({
 
 	// Fake skill to mimic a target dying with DD active
 	GAIN_SOUL_GAUGE: { name: "+10 Soul Gauge", label: { zh: "灵魂量谱+10" } },
+	GAIN_IMMORTAL_SACRIFICE: { name: "8 Immortal Sacrifice", label: { zh: "8层死亡祭品" } },
 });
 
 export const RPR_COOLDOWNS = ensureRecord<CooldownData>()({
