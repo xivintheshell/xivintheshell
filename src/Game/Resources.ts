@@ -527,6 +527,7 @@ ALL_JOBS.forEach((job) => {
 	makeResource(job, "IN_COMBAT", 1, { default: 0 });
 	makeResource(job, "MANA", 10000, { default: 10000 });
 	makeResource(job, "TINCTURE", 1, { timeout: 30 });
+	// sprint's duration is manually set in RoleActions.ts to account for out-of-combat duration
 	makeResource(job, "SPRINT", 1, { timeout: 10 });
 	makeResource(job, "PARTY_SIZE", 8, { default: 8 });
 	makeResource(job, "AUTOS_ENGAGED", 1, { default: 0 });
