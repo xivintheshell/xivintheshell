@@ -1,5 +1,14 @@
 [
 	{
+		"date": "12/16/26",
+		"changes": [
+			"Extended the duration of Sprint when out of combat."
+		],
+		"changes_zh": [
+			"延长了【疾跑】在非战斗状态下的持续时间。"
+		]
+	},
+	{
 		"date": "12/12/26",
 		"changes": [
 			"[RPR] Added an \"8 Immortal Sacrifice\" action that maximizes stacks of Immortal Sacrifice."
