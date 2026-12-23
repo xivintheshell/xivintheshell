@@ -333,13 +333,15 @@ makeAbility(ALL_JOBS, "ULTRA_POTION", 1, "cd_TINCTURE", {
 	onConfirm: combineEffects(cancelDualcast, bunny),
 });
 
-makeResourceAbility(ALL_JOBS, "SPRINT", 1, "cd_SPRINT", {
-	rscType: "SPRINT",
+makeAbility(ALL_JOBS, "SPRINT", 1, "cd_SPRINT", {
 	applicationDelay: 0.133, // delayed
 	cooldown: 60,
 	assetPath: "General/Sprint.png",
 	validateAttempt: notInTCJ,
-	onConfirm: combineEffects(cancelDualcast, bunny),
+	onConfirm: combineEffects(cancelDualcast, bunny, (state) => {
+		state.resources.get("SPRINT").gain(1);
+		state.enqueueResourceDrop("SPRINT", state.isInCombat() ? 10 : 20);
+	}),
 });
 
 // Fake auto-attack ability that is special-case hidden from the UI. Should never be constructable.
